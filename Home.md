@@ -5,3 +5,4 @@ Using the SUMO simulator, we developed several parameters and measures using Tra
 
 We imagined that for a map of a given city, the city would be divided into areas, 
 which when the pollution rate exceeds a certain threshold in these then we act on the infrastructure and the vehicles present in this zone.
+
