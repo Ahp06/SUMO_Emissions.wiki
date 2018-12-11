@@ -18,3 +18,6 @@ Will load the configuration file "config1.json" and save logs into the logs dire
 
 By using -ref option it will launch a reference simulation (without acting on infrastructure and vehicles) 
 
+By default logs will be in the logs file in the working directory with this format: 
+`sumo_project/logs/sumo_logs_{current_timestamp}.log`
+
